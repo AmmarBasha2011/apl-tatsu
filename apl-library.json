@@ -1,0 +1,18 @@
+{
+  "name": "tatsu",
+  "version": "1.0.0",
+  "title": "مكتبة tatsu للغة APL",
+  "description": "مولد المحللات. كلمات عربية للغة APL تلف حزمة tatsu.",
+  "entry": "tatsu_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "TatSu"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "tatsu"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-tatsu"
+}
